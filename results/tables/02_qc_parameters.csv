@@ -1,0 +1,4 @@
+"parameter","operator","threshold"
+"min_features",">",200
+"max_features","<",6000
+"max_mt","<",15

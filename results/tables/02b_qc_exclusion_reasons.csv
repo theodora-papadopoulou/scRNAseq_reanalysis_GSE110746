@@ -1,0 +1,7 @@
+"QC_reason","Predicted_class","Freq"
+"High gene count","singlet",260
+"High mitochondrial RNA","singlet",61
+"Passed QC","singlet",8080
+"High gene count","doublet",8
+"High mitochondrial RNA","doublet",0
+"Passed QC","doublet",425

@@ -1,0 +1,5 @@
+"sample","condition","cells_before","retained_mt10","retained_mt15","removed_mt10","removed_mt15","removed_pct_mt10","removed_pct_mt15"
+"ADAR_S1","Adar1_KO",2014,1925,1950,89,64,4.41906653426018,3.17775571002979
+"ADAR_S2","Adar1_KO",1972,1901,1905,71,67,3.60040567951318,3.39756592292089
+"Control_S3","Control",2004,1895,1920,109,84,5.43912175648703,4.19161676646707
+"Control_S4","Control",2844,2698,2730,146,114,5.13361462728551,4.0084388185654

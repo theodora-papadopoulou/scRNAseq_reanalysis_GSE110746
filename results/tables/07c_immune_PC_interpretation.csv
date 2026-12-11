@@ -1,0 +1,6 @@
+"PC","positive_loadings","negative_loadings","interpretation"
+"PC1","Cd68, Lyz2, C1qa, Fcer1g","Cd3d, Cd3e, Cd8a, Nkg7","Myeloid versus lymphoid identity"
+"PC2","Folr2, Mrc1, Lyve1, Gas6","Il1b, Ccr2, Ly6c2, H2-Ab1","Resident-like macrophages versus inflammatory myeloid cells"
+"PC3","Flt3, Ccr7, Fscn1, Napsa","Mki67, Top2a, Birc5, Cdk1","Dendritic-associated versus proliferative programmes"
+"PC4","Arg1, Hilpda, Egln3, Spp1, Mmp12","H2-Ab1, Cd74, Batf3, Cxcl9","Hypoxia-associated macrophage programmes versus antigen presentation"
+"PC5","Ly6c2, Ccr2, Plac8, Ms4a4c","Fscn1, Ccr7, Ccl22, Flt3","Monocytes versus migratory dendritic cells"

@@ -1,0 +1,7 @@
+"parameter","value"
+"selected_pcs","20"
+"k.param","20"
+"algorithm","Leiden"
+"resolution","0.5"
+"seed","1234"
+"batch_correction","None"

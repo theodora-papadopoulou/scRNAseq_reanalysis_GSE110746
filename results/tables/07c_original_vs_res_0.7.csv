@@ -1,0 +1,11 @@
+"","1","2","3","4","5","6","7","8","9","10","11","12"
+"Arg1+ macrophages",23,8,176,821,12,0,0,0,0,0,0,1
+"cDC1",0,0,0,0,0,0,1,0,137,0,1,0
+"Cytotoxic CD8+ T cells",0,0,2,3,10,569,2,4,2,151,0,1
+"Inflammatory monocytes",2,1,101,10,807,0,0,269,5,0,0,67
+"Mature dendritic cells",0,1,1,0,1,2,2,3,1,0,128,0
+"Plasmacytoid dendritic cells",0,0,0,0,0,0,0,38,0,0,0,0
+"Proliferating CD8+ T cells",0,0,0,0,0,127,568,0,0,0,0,0
+"Proliferating myeloid cells",355,0,0,1,0,0,0,0,5,0,0,17
+"Resident-like macrophages",25,1013,4,21,0,0,0,0,0,0,0,5
+"Tumour-associated macrophages",787,6,626,53,44,1,0,0,1,0,0,8

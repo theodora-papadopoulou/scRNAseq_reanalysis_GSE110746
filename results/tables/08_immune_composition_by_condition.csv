@@ -1,0 +1,29 @@
+"condition","immune_cell_type","mean_percentage","sd_percentage"
+"Adar1_KO","Arg1+ macrophages",9.28444623088647,4.78995594946361
+"Adar1_KO","Cytotoxic CD8+ T cells",12.0723006581922,0.754962523248462
+"Adar1_KO","Fcgr4+ macrophages",13.6036024719891,2.37662202318616
+"Adar1_KO","Inflammatory macrophages",13.9916093051299,7.40929102228079
+"Adar1_KO","Inflammatory monocytes",17.8917960441474,4.70389022181329
+"Adar1_KO","Migratory dendritic cells",2.46625299368604,1.13078582795889
+"Adar1_KO","NK cells",2.61133162504815,1.3836834700604
+"Adar1_KO","Plasmacytoid dendritic cells",0.742036376425665,0.310422825735691
+"Adar1_KO","Proliferating CD8+ T cells",11.0580691353062,0.951341598413443
+"Adar1_KO","Proliferating macrophages",5.06496089366762,2.720855327414
+"Adar1_KO","Resident-like macrophages",3.31719255053677,2.60616023662715
+"Adar1_KO","Retnla+ macrophages",1.59176171096485,0.981924982198372
+"Adar1_KO","cDC1",1.91045319801035,0.254111503413394
+"Adar1_KO","cDC2-like cells",4.39418680600914,0.856749235206431
+"Control","Arg1+ macrophages",16.9633652842608,7.98317520670553
+"Control","Cytotoxic CD8+ T cells",8.45651088188402,1.5847727327636
+"Control","Fcgr4+ macrophages",13.1918432291567,4.03465638592662
+"Control","Inflammatory macrophages",7.34195015911434,5.71150915712342
+"Control","Inflammatory monocytes",9.39250817982161,3.51517103080781
+"Control","Migratory dendritic cells",1.42618631424602,0.621526110678162
+"Control","NK cells",2.03194932672545,1.96356295847558
+"Control","Plasmacytoid dendritic cells",0.379617357229298,0.00916838735474978
+"Control","Proliferating CD8+ T cells",6.19161272146347,2.32526149911883
+"Control","Proliferating macrophages",5.55143362979184,2.08727959278103
+"Control","Resident-like macrophages",21.3103962171126,16.1536232143794
+"Control","Retnla+ macrophages",1.61923650729621,0.348511909447835
+"Control","cDC1",2.38595471804427,0.58343768666738
+"Control","cDC2-like cells",3.75743547385338,1.3702777446494

@@ -1,0 +1,6 @@
+"parameter","value"
+"scaled_features","2000"
+"calculated_pcs","50"
+"selected_pcs","20"
+"seed","1234"
+"batch_correction","None"
