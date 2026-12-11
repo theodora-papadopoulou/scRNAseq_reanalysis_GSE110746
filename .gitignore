@@ -48,7 +48,29 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+# Input data
+/data/*.gz
 
+# Intermediate objects
+/checkpoints/
+*.rds
+*.RData
+
+# RStudio files
+.Rproj.user/
+.Rhistory
+.Ruserdata
+
+# Legacy analysis outputs
+/output/
+/plots/
+
+# Intermediate figures
+/results/figures/unformatted/
+
+# Operating system files
+Thumbs.db
+.DS_Store
 # compiled code 
 src/*.o
 src/*.so
